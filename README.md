@@ -12,7 +12,7 @@ Rust-generated WebAssembly and using them to create a Website.
 ## 🚴 Usage
 
 ```sh
-npx github:patrickovm/create-wasm-app my-app
+npx @patrickovm/create-wasm-app my-app
 ```
 
 ## 🔋 Batteries Included
