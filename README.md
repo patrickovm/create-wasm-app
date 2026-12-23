@@ -3,6 +3,7 @@
 **An `npm init` template for kick starting a project that uses NPM packages containing Rust-generated WebAssembly and bundles them with Webpack.**
 
 [![Build Status](https://github.com/patrickovm/create-wasm-app/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/patrickovm/create-wasm-app/actions/workflows/build.yml)
+[![npm version](https://img.shields.io/npm/v/@patrickovm/create-wasm-app.svg)](https://www.npmjs.com/package/create-wasm-app)
 
 ## About
 
